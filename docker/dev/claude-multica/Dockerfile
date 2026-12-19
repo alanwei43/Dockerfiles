@@ -6,7 +6,7 @@ LABEL maintainer="Alan Wei" \
     org.opencontainers.image.version="v11"
 
 ARG TARGETARCH
-ARG MULTICA_VERSION="0.14.1"
+ARG MULTICA_VERSION="0.17.0"
 
 ENV DO_NOT_TRACK=true \
     ANALYTICS_DISABLED=true
