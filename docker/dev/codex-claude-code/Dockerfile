@@ -3,10 +3,10 @@ FROM debian:12.15
 LABEL maintainer="Alan Wei" \
     org.opencontainers.image.source="https://github.com/alanwei43/Dockerfiles" \
     org.opencontainers.image.created="2026-09-13" \
-    org.opencontainers.image.version="v8"
+    org.opencontainers.image.version="v9"
 
-ARG CODEX_VERSION="0.154.0"
-ARG CLAUDE_CODE_VERSION="2.1.270"
+ARG CODEX_VERSION="0.179.0"
+ARG CLAUDE_CODE_VERSION="2.1.355"
 ARG NODE_VERSION="24.21.0"
 ARG UV_VERSION="0.12.13"
 
