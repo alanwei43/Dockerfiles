@@ -3,7 +3,7 @@ FROM alanway/dev:claude-in-one
 LABEL maintainer="Alan Wei" \
     org.opencontainers.image.source="https://github.com/alanwei43/Dockerfiles" \
     org.opencontainers.image.created="2026-10-28" \
-    org.opencontainers.image.version="v11"
+    org.opencontainers.image.version="v12"
 
 ARG TARGETARCH
 ARG MULTICA_VERSION="0.17.0"
